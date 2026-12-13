@@ -6,8 +6,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.1] - Dec 12, 2026
+
 ### Changed
 - Support for Julia versions below v1.10 is dropped
+- Improved EPG, flip-angle estimation, and NNLS performance and robustness
+- Parallelized NIfTI output compression and saving
+
+### Fixed
+- Fixed a read-only `Project.toml` permission error during `Pkg.add` / `Pkg.build` on Julia v1.13+
 
 ## [0.7.0] - Sep 3, 2026
 

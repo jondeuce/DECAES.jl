@@ -1,7 +1,7 @@
 name = "DECAESApp"
 uuid = "d8797698-3039-405c-b3a8-98519dba00aa"
 authors = ["Jonathan Doucette <jdoucette@physics.ubc.ca>"]
-version = "0.7.0"
+version = "0.7.1"
 
 [deps]
 DECAES = "d84fb938-a666-558e-89d9-d531edc6724f"

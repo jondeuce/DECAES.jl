@@ -1,6 +1,6 @@
 module DECAES
 
-const VERSION = v"0.7.0"
+const VERSION = v"0.7.1"
 
 # Standard libraries
 using Dates: Dates
