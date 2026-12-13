@@ -1,5 +1,0 @@
-[deps]
-DECAES = "d84fb938-a666-558e-89d9-d531edc6724f"
-
-[compat]
-DECAES = "0.7"

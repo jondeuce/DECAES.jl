@@ -2,7 +2,6 @@
     DECAES_PATH = pkgdir(DECAES)
     decaes_proj = TOML.parsefile(joinpath(DECAES_PATH, "Project.toml"))
     decaes_app_proj = TOML.parsefile(joinpath(DECAES_PATH, "api", "DECAESApp", "Project.toml"))
-    decaes_cli_proj = TOML.parsefile(joinpath(DECAES_PATH, "api", "DECAESCLI", "Project.toml"))
 
     @test DECAES.VERSION == VersionNumber(decaes_proj["version"])
 
@@ -12,7 +11,6 @@
     end
 
     @test decaes_app_proj["compat"]["DECAES"] == "$(major).$(minor)"
-    @test decaes_cli_proj["compat"]["DECAES"] == "$(major).$(minor)"
 
     for file in ["decaes.m", "decaes_pyjulia.py", "decaes_pyjuliacall.py", "decaes.sh"]
         contents = readchomp(joinpath(DECAES_PATH, "api", file))
